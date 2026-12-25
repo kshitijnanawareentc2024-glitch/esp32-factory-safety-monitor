@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/cc526f2c-2389-4377-9310-c67662c4ce25
+
 # ESP32 Factory Safety & Monitoring System
 
 A real-time IoT safety monitoring prototype built with an **ESP32** microcontroller and **ThingSpeak** cloud telemetry. Designed for industrial/factory environments to provide instant on-site alerts alongside live remote monitoring and historical CSV data logging.
